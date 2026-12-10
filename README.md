@@ -1,6 +1,10 @@
 # Favignana Top Spot
 
-![Version](https://img.shields.io/badge/version-3.6.1%2B8-blue.svg)
+![Version](https://img.shields.io/badge/version-3.6.2%2B9-blue.svg)
+
+Toolchain Android isolato tramite `.fvmrc`: eseguire i comandi Flutter con
+`fvm flutter` (non usare `flutter upgrade` globale). Vedere `adempimenti.md`
+per versioni, verifiche e procedura di migrazione delle altre isole.
 ![Flutter](https://img.shields.io/badge/Flutter-3.0+-02569B.svg?logo=flutter)
 ![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-lightgrey.svg)
 
@@ -386,7 +390,7 @@ Uso:
 
 ## Versione
 
-**Versione attuale:** 3.6.1+8
+**Versione attuale:** 3.6.2+9
 
 ## Localizzazione
 
